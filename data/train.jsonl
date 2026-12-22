@@ -1,0 +1,3 @@
+{"messages":[{"role":"user","content":"What is 24 multiplied by 16?"},{"role":"assistant","content":"24 × 16 = 24 × (10 + 6) = 240 + 144 = 384.\nFinal answer: 384."}]}
+{"messages":[{"role":"user","content":"A shop has 45 apples and sells 18. How many apples remain?"},{"role":"assistant","content":"Initially there are 45 apples. The shop sells 18.\nRemaining apples = 45 - 18 = 27.\nFinal answer: 27."}]}
+{"messages":[{"role":"user","content":"If all roses are flowers and all flowers are plants, are all roses plants?"},{"role":"assistant","content":"All roses belong to the set of flowers. All flowers belong to the set of plants. Therefore, roses are a subset of plants.\nFinal answer: Yes."}]}

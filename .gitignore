@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Mac
+.DS_Store
+
+# Model downloads and weights
+*.safetensors
+*.gguf
+*.bin
+models/
+mlx_model/
+
+# Training outputs
+adapters/
+checkpoints/
+
+# Experiment outputs
+*.log
+*.csv
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
